@@ -1,0 +1,9 @@
+# Warna aksen biru; mode terang/gelap tetap mengikuti pengaturan pengguna.
+[theme.light]
+primaryColor = "#2563eb"
+
+[theme.dark]
+primaryColor = "#3b82f6"
+
+[browser]
+gatherUsageStats = false
